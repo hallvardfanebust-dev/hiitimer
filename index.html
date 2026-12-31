@@ -3,60 +3,158 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HIITimer — Support</title>
+<title>HIITimer: HIIT interval timer for iPhone and Apple Watch</title>
+<meta name="description" content="An easy interval timer for HIIT, Tabata, Norwegian 4×4, EMOM, AMRAP and circuits. Free to download. No ads, no account and no subscription.">
 <style>
-  :root { color-scheme: light dark; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    line-height: 1.6; max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem;
-    color: #1c1c1e; background: #fff;
-  }
-  @media (prefers-color-scheme: dark) { body { color: #eaeaea; background: #121214; } a { color: #6fa8ff; } }
-  h1 { font-size: 2rem; margin-bottom: .25rem; }
-  h2 { font-size: 1.2rem; margin-top: 2.25rem; }
-  h3 { font-size: 1rem; margin-top: 1.5rem; margin-bottom: .25rem; }
-  .tagline { color: #6b6b70; margin-top: 0; font-size: 1.05rem; }
-  ul { padding-left: 1.25rem; }
-  footer { margin-top: 4rem; font-size: .85rem; color: #6b6b70; border-top: 1px solid #d8d8dc; padding-top: 1rem; }
+  :root { color-scheme: light dark; --t:#1c1c1e; --m:#5f5f66; --b:#fff; --l:#d8d8dc; --a:#b9330f; --k:#f5f5f7; }
+  @media (prefers-color-scheme: dark) { :root { --t:#eaeaea; --m:#a5a5ad; --b:#121214; --l:#3a3a3e; --a:#ff8a66; --k:#1d1d20; } }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 5rem; color: var(--t); background: var(--b); }
+  a { color: var(--a); }
+  h1 { font-size: 2.1rem; line-height: 1.15; margin: .25rem 0 1rem; text-wrap: balance; }
+  h2 { font-size: 1.4rem; margin: 3rem 0 .75rem; }
+  h3 { font-size: 1rem; margin: 1.5rem 0 .25rem; }
+  .name { font-weight: 700; margin: 0; }
+  .lead { font-size: 1.15rem; }
+  .button { display: inline-block; background: #c93a14; color: #fff; text-decoration: none; font-weight: 600; padding: .7rem 1.2rem; border-radius: .7rem; margin: .5rem 0; }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin: 2.5rem auto; max-width: 36rem; }
+  .shots img.watch { border-radius: 0; box-shadow: none; }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; border-radius: 12% / 5.5%; display: block; box-shadow: 0 0 0 1px var(--l); }
+  .shots figcaption { text-align: center; color: var(--m); font-size: .9rem; line-height: 1.35; margin-top: .6rem; }
+  @media (max-width: 34rem) { .shots { gap: .75rem; } }
+  .wide { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { text-align: left; vertical-align: top; padding: .55rem .75rem .55rem 0; border-bottom: 1px solid var(--l); }
+  td:first-child { font-weight: 600; white-space: nowrap; }
+  ul { padding-left: 1.25rem; } li { margin: .35rem 0; }
+  .small, footer { color: var(--m); font-size: .9rem; }
+  footer { margin-top: 4rem; border-top: 1px solid var(--l); padding-top: 1rem; }
+  @media (max-width: 34rem) { td:first-child, th:first-child { white-space: normal; width: 27%; } th:last-child, td:last-child { width: 3.2rem; padding-right: 0; } table { font-size: .95rem; } }
 </style>
+<link rel="canonical" href="https://hallvardfanebust-dev.github.io/hiitimer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="HIITimer">
+<meta property="og:title" content="HIITimer: HIIT interval timer for iPhone and Apple Watch">
+<meta property="og:description" content="An easy interval timer for HIIT, Tabata, Norwegian 4×4, EMOM, AMRAP and circuits. Free to download. No ads, no account and no subscription.">
+<meta property="og:url" content="https://hallvardfanebust-dev.github.io/hiitimer/">
+<meta property="og:image" content="https://hallvardfanebust-dev.github.io/hiitimer/bilder/deling.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="HIITimer: the main screen and the orange-red work screen">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "HIITimer",
+ "description": "An easy interval timer for HIIT, Tabata, Norwegian 4×4, EMOM, AMRAP and circuits. Free to download. No ads, no account and no subscription.",
+ "url": "https://hallvardfanebust-dev.github.io/hiitimer/",
+ "downloadUrl": "https://apps.apple.com/app/id6797226527",
+ "image": "https://hallvardfanebust-dev.github.io/hiitimer/bilder/deling.jpg",
+ "applicationCategory": "HealthApplication",
+ "operatingSystem": "iOS 18, iPadOS 18, watchOS 11 or later",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD",
+  "description": "Free to download. Pro is an optional one-time purchase, not a subscription, with a free 14-day trial."
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Hallvard Fanebust"
+ }
+}
+</script>
 </head>
 <body>
 
-<h1>HIITimer</h1>
-<p class="tagline">An interval training timer for iPhone and Apple Watch. Support and contact.</p>
-<p><a href="https://apps.apple.com/app/id6797226527">Get HIITimer: Interval Timer on the App Store</a></p>
+<p class="name">HIITimer</p>
+<h1>An interval timer that’s easy to use</h1>
+<p class="lead">Choose how long you want to work, how long you want to rest and how many intervals you want to do. Then press Start. The whole screen turns orange-red when it’s time to work and blue when it’s time to rest, and you can read the numbers from across the room.</p>
+<p>For HIIT and all your other intervals, on iPhone, iPad and Apple Watch. No ads, no account and no subscription.</p>
+<p><a class="button" href="https://apps.apple.com/app/id6797226527">Get HIITimer on the App Store</a></p>
+
+<div class="shots">
+<figure><img src="bilder/setup.jpg" width="480" height="1043" alt="HIITimer’s main screen, with work time, rest time and number of intervals, and a Start button"><figcaption>Set it up</figcaption></figure>
+<figure><img src="bilder/work.jpg" width="480" height="1043" alt="Work: large white numbers on an orange-red screen"><figcaption>Work</figcaption></figure>
+<figure><img src="bilder/rest.jpg" width="480" height="1043" alt="Rest in a circuit: the next exercise, the time left and your heart rate on a blue screen"><figcaption>Rest, and see what’s next (Pro)</figcaption></figure>
+</div>
+
+<h2>Keep your mind on the workout</h2>
+<ul>
+<li><strong>You don’t have to look at the screen.</strong> Sounds tell you when a change is coming and count down the last few seconds.</li>
+<li><strong>Your music keeps playing.</strong> HIITimer never pauses Spotify, Apple Music or whatever you’re listening to, and never turns it down.</li>
+<li><strong>You can lock your phone.</strong> The timer keeps going, and you can see the time left on the Lock Screen and in the Dynamic Island. That’s free too.</li>
+<li><strong>You can leave your phone behind.</strong> With Pro, Apple Watch runs the whole workout on its own and taps your wrist at every change.</li>
+<li><strong>You can see how hard you’re working.</strong> With Pro, you see your heart rate as you train, from Apple Watch or a Bluetooth heart rate sensor.</li>
+</ul>
+
+<h2>What do you want to do today?</h2>
+<div class="wide"><table>
+<tr><th>Workout</th><th>What HIITimer does for you</th><th>Free or Pro</th></tr>
+<tr><td>Your own intervals</td><td>Up to 20 intervals, with the work and rest times you choose.</td><td>Free</td></tr>
+<tr><td>30/15</td><td>30 seconds of work and 15 seconds of rest, 10 times. Ready to start.</td><td>Free</td></tr>
+<tr><td>Tabata</td><td>20 seconds of work and 10 seconds of rest, 8 times. Ready to start.</td><td>Free</td></tr>
+<tr><td>Norwegian 4×4</td><td>Four intervals of 4 minutes, with 3 minutes of rest. Ready to start.</td><td>Free</td></tr>
+<tr><td>Threshold 5×6</td><td>Five intervals of 6 minutes, with 1 minute of rest. Ready to start.</td><td>Free</td></tr>
+<tr><td>EMOM</td><td>Every minute on the minute. Tap when you finish the round, and see how long it took. The rest of the time is yours to recover.</td><td>Pro</td></tr>
+<tr><td>AMRAP</td><td>As many rounds as you can in the time you set. One tap per round, so you never lose count.</td><td>Pro</td></tr>
+<tr><td>Circuits</td><td>Give each exercise a name, and see what’s next while you rest.</td><td>Pro</td></tr>
+<tr><td>Work:Rest</td><td>Tap when you’re done, and get a rest that matches how long you worked.</td><td>Pro</td></tr>
+<tr><td>Pyramids and ladders</td><td>Intervals that get longer, shorter, or both.</td><td>Pro</td></tr>
+<tr><td>Mixed Intervals</td><td>Give each set its own times, such as 10&nbsp;×&nbsp;60/30 and then 15&nbsp;×&nbsp;40/20.</td><td>Pro</td></tr>
+</table></div>
+
+<h2>Do you need Pro?</h2>
+<p><strong>Maybe not.</strong> If you do regular intervals, the free version is likely all you need. You also get a warmup, reminders, a widget, and your workouts saved to Apple Health if you like.</p>
+<p><strong>Pro is for you</strong> if you want to use Apple Watch, see your heart rate, do any of the Pro workouts above, or save your own. It also gives you up to 99 intervals and 20 sets, and a short report to copy to your training log.</p>
+<div class="shots">
+<figure><img src="bilder/emom.jpg" width="480" height="1043" alt="EMOM: the time left in the round, a large button to tap when you finish, and your heart rate"><figcaption>EMOM: tap when done</figcaption></figure>
+<figure><img src="bilder/builder.jpg" width="480" height="1043" alt="The Workout Builder, where you put your own workout together"><figcaption>Build your own workout</figcaption></figure>
+<figure><img class="watch" src="bilder/watch.png" width="480" height="1043" alt="HIITimer on Apple Watch, with the time left and your heart rate"><figcaption>Train with Apple Watch</figcaption></figure>
+</div>
+<p>You pay for Pro once. It isn’t a subscription. You can try everything free for 14 days, and you won’t be charged when the trial ends.</p>
+
+<h2>Is HIITimer right for you?</h2>
+<h3>It’s a good choice if you</h3>
+<ul>
+<li>want to start a workout quickly, without learning a complicated app</li>
+<li>train at home, at the gym or in a group, and need to see the timer from a distance</li>
+<li>do several kinds of training and want one timer for all of them</li>
+<li>are tired of ads, accounts and subscriptions</li>
+</ul>
+<h3>Choose another app if you</h3>
+<ul>
+<li>want GPS, or intervals measured in distance instead of time</li>
+<li>want a voice that reads the exercises out loud</li>
+<li>want workout videos or a training plan</li>
+<li>use Android</li>
+</ul>
+
+<h2>Questions and answers</h2>
+<h3>Is HIITimer free?</h3>
+<p>Yes, and there are no ads. If you do regular intervals, the free version is likely all you need. Pro is something you buy once, and you can try it free for 14 days first.</p>
+<h3>Which devices does HIITimer work on?</h3>
+<p>iPhone and iPad with iOS 18 or iPadOS 18 or later, and Apple Watch with watchOS 11 or later.</p>
+<h3>Can I use it on Apple Watch without my iPhone?</h3>
+<p>Yes, with Pro. You set up your workouts on iPhone, and then Apple Watch can run them on its own.</p>
+<h3>Does it work without an internet connection?</h3>
+<p>Yes. You only need a connection to download the app and to buy Pro or start the trial.</p>
+<h3>Which languages is the app in?</h3>
+<p>Arabic, Chinese (Simplified), Dutch, English, French, German, Indonesian, Italian, Japanese, Korean, Norwegian, Polish, Portuguese (Brazil), Spanish, Swedish and Turkish.</p>
+<h3>Why does the countdown on the Lock Screen show “1:--”?</h3>
+<p>iPhone hides the seconds to save power when the screen is dimmed. Wake the screen, and they come back.</p>
+<h3>I can’t hear the sounds over my music. What can I do?</h3>
+<p>Choose a higher level under Sound in the app. There are three levels.</p>
+<h3>I bought Pro, but it’s still locked.</h3>
+<p>Open the purchase screen in the app and tap <em>Restore Purchase</em>. Make sure you’re signed in with the Apple Account you used to buy Pro. If that doesn’t help, send me an email.</p>
 
 <h2>Get in touch</h2>
-<p>Questions, bug reports and feature requests are welcome at
-<a href="mailto:hiitimer.app@gmail.com">hiitimer.app@gmail.com</a>.
-Please mention your iPhone model and iOS version if you are reporting a problem — it makes it far easier to reproduce.</p>
-
-<h2>Common questions</h2>
-
-<h3>Does the timer keep running when I lock the screen?</h3>
-<p>Yes. HIITimer keeps its audio session active for the whole workout so the pre-alert and the 3-2-1 countdown arrive on time even with the phone locked and in your pocket. The Lock Screen also shows a Live Activity with the remaining time.</p>
-
-<h3>Why does the countdown on the Lock Screen show "1:--"?</h3>
-<p>That is iOS saving power on the always-on display: it hides the seconds and updates the minutes once a minute. Wake the screen and the seconds reappear. Apple's own Timer app behaves the same way.</p>
-
-<h3>Will HIITimer interrupt my music?</h3>
-<p>No. The app mixes its cues with whatever you are listening to and never lowers the volume of your music. If the cues are hard to hear over a loud track, raise the cue level in the Sound section.</p>
-
-<h3>I bought Pro but the app still behaves as if I have not.</h3>
-<p>Open the app, go to the purchase screen and tap <em>Restore purchases</em>. Make sure you are signed in with the same Apple Account you bought with. If that does not help, email us.</p>
-
-<h3>Is Pro a subscription?</h3>
-<p>No. Pro is a one-time purchase. There is no subscription, no renewal and nothing to cancel.</p>
-
-<h3>Does the app work without an internet connection?</h3>
-<p>Yes, completely. HIITimer never needs a connection at all — there is no account, no sync and no advertising. Put the phone in flight mode and everything works exactly as before.</p>
-
-<h2>Privacy</h2>
-<p><a href="./privacy.html">Privacy Policy (English)</a> · <a href="./personvern.html">Personvernerklæring (norsk)</a></p>
+<p>I’m Hallvard, and I make HIITimer in Norway. If something doesn’t work, or you’re missing something, write to me at <a href="mailto:hiitimer.app@gmail.com">hiitimer.app@gmail.com</a>. If you’re reporting a problem, please tell me which iPhone and iOS version you have.</p>
 
 <footer>
+<p><a href="./privacy.html">Privacy Policy (English)</a> · <a href="./personvern.html">Personvernerklæring (norsk)</a></p>
 <p>HIITimer · Hallvard Fanebust · Norway</p>
 </footer>
-
 </body>
 </html>
